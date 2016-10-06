@@ -4,7 +4,7 @@ title:  "Basic About Movie Recommender System "
 date:   2016-10-06
 summary: Hướng dẫn xây dựng một movie recommender dùng User-User collabotive filtering. 
 categories: [Algorithms]
-tags: ["Kmeans"]["Rails"]["PearsonSimilarity"]
+tags: ["RecommenderSystem"]
 images: /images/solr-logo.png
 author: Vinh Nguyen
 ---
